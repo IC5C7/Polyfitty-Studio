@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <img src="app/assets/PolyfittyStudioRuntime.png" alt="Polyfitty Runtime" width="1582">
+</p>
+
+<p align="center">
   <strong>A Windows desktop workspace for 3D surface reconstruction, mesh inspection, texture baking, and asset export.</strong>
 </p>
 
